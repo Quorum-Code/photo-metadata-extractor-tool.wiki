@@ -10,9 +10,9 @@
 `--user` to the end of the command, this installs the libraries to the current user.)
 
 ## Install MLM
-
+TODO!!!
 
 ## Run PMET
 
-
-7. 
+1. Open the command line interface in the PMET folder, from the file explorer right-click within the window, but not on a file or folder, and select `Open in Terminal`.
+2. Type `python main.py` in the command line and press enter to run the program.
