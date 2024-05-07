@@ -1,0 +1,1 @@
+Image Taking Examples
