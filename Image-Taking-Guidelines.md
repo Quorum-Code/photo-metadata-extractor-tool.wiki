@@ -1,5 +1,33 @@
 # Overall Process Guidelines
-## 
-![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/48dffa52-a27d-4703-97ea-a30bd0f1d447)
+
+![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/1be31257-e80d-4dba-bdbd-a3ee7bdb3ddd)
+
+## Examples of acceptable image pairs
+
+![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/6c5c7b0e-50e4-43f8-83b5-de16a46d8ec4)
+![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/249a1afc-5baf-4c8a-a703-3fd48f23c889)
+![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/ff9194a9-c680-4354-aaff-40bbc426b4dd)
+![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/aa5a5cba-f30c-4b41-a544-5092e0f40a1b)
+![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/be184d4b-fda1-4447-a3b5-8df5faff22a2)
+![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/db5e5122-1fbb-496b-b300-681d2c1cd39b)
+![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/38befacc-2c8e-4435-be8b-e9d28f2709f1)
+
+## Examples of images with problems and explanations
+
+![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/ebe4a4f8-c484-4ef3-9898-d2a89efed2e4)
+![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/7c324748-4c86-4a1c-b8a4-7d6f91aa1356)
+![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/9c567526-8533-44be-8035-c0d10e24d3de)
+![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/a6e28e25-c55a-4721-ba67-43475e9f0abb)
+![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/3f23a008-9cb0-4518-b878-0838caeb5851)
+![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/49f1219f-381d-4dd3-8654-5389ba7ad1b7)
+![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/8c610f48-00b0-4dfa-a0d9-d179b4d8a60f)
+![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/46a20caa-68fc-458b-9eb7-45671509851d)
+![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/cade6d5a-a868-4832-ae70-1e47523b39a5)
+![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/2d1d872b-e396-46dd-b530-43a0e5436e3c)
+
+
+
+
+
 
 
