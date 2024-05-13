@@ -10,7 +10,7 @@
 `--user` to the end of the command, this installs the libraries to the current user.)
 
 ## Install MLM
-TODO!!!
+Follow instructions [here](https://github.com/Quorum-Code/photo-metadata-extractor-tool/wiki/Installing-Machine-Learning-Models).
 
 ## Run PMET
 
