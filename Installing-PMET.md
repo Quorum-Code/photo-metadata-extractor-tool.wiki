@@ -6,6 +6,7 @@
 ## Installing PMET
 ### 1. **Installing Python**
 Follow the instructions to download [Python 3.11](https://www.python.org/downloads/release/python-3119/). When installing Python be sure to check the box that says "Add Python to PATH" or add Python to environment variable.
+
 ![install-python](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/a7d3957d-6537-42ee-bf5b-125ed9be0ddc)
 
 ***
@@ -27,6 +28,7 @@ You can do this by right-clicking the ZIP and then click `Extract all...`. Leave
 
 ### 5. **Opening the Command Line**
 Press the Windows key or click the Windows search bar then type `cmd` and click `Command Prompt`.
+
 ![move-cmd](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/2bc1f819-b787-4d31-b27d-29871ab0290d)
 
 ***
@@ -60,4 +62,5 @@ Follow instructions [here](https://github.com/Quorum-Code/photo-metadata-extract
 
 1. Open the command line interface in the PMET folder, from the file explorer right-click within the window, but not on a file or folder, and select `Open in Terminal`.
 2. Type `python main.py` in the command line and press enter to run the program.
+
 ![run-pmet](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/9d1026f4-6dc6-4f25-a2a5-23033509c469)
