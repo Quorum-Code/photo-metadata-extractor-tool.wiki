@@ -29,24 +29,20 @@ You can do this by right-clicking the ZIP and then click `Extract all...`. Leave
 ### 5. **Opening the Command Line**
 Press the Windows key or click the Windows search bar then type `cmd` and click `Command Prompt`.
 
-![move-cmd](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/2bc1f819-b787-4d31-b27d-29871ab0290d)
+![open-cmd](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/84419131-471f-4eb6-bcfa-4e6593d6b902)
 
 ***
 
 ### 6. **Moving to the program folder**
+Click near the folder path to copy the path as text. Then type `cd`, then space, and then paste the path into the command line with `Ctrl + V`.
 Within the command prompt type `cd` add a space. Then from the file explorer copy the program location and paste it into the command prompt.
 
-*Click at the arrow to select the folder path as text*
+|Instruction|Photo Example|
+|-|-|
+|*Where to click to get the folder path*|![copy-file-path](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/22eeafae-1038-4029-8c42-3d197d4fdc79)|
+|*The folder path*|![copy-file-path-result](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/555ee87d-5ba3-4ae6-94ed-d3b63244b72a)|
+|*Command within the command line interface*|![move-cmd](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/9a8b84ef-fdee-48c4-955a-2b466fb1ae54)|
 
-![copy-file-path](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/22eeafae-1038-4029-8c42-3d197d4fdc79)
-
-*The text should look similar to the above*
-
-![copy-file-path-result](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/555ee87d-5ba3-4ae6-94ed-d3b63244b72a)
-
-*Command within the command line interface*
-
-![move-cmd](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/7db47ed1-763c-49a1-88fb-b800ebfc39f0)
 
 ***
 
