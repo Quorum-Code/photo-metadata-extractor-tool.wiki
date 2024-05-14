@@ -34,8 +34,7 @@ Press the Windows key or click the Windows search bar then type `cmd` and click 
 ***
 
 ### 6. **Moving to the program folder**
-Click near the folder path to copy the path as text. Then type `cd`, then space, and then paste the path into the command line with `Ctrl + V`.
-Within the command prompt type `cd` add a space. Then from the file explorer copy the program location and paste it into the command prompt.
+Within the command prompt type `cd` add a space. Then from the file explorer copy the program location and paste it into the command prompt and press enter to run the command.
 
 |Instruction|Photo Example|
 |-|-|
