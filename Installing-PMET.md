@@ -4,13 +4,51 @@
 1. **Downloading the MLM Folder** - The download may take some time so it can be faster to download the Machine Learning Models in the background while installing PMET.
 
 ## Installing PMET
-1. **Installing Python** - Follow the instructions to download [Python 3.11](https://www.python.org/downloads/release/python-3119/). When installing Python be sure to check the box that says "Add Python to PATH" or add Python to environment variable.
-2. **Downloading the program** - Navigate to the [main Github page](https://github.com/Quorum-Code/photo-metadata-extractor-tool), click the green `Code` button, then at the bottom click `Download ZIP`.
-3. **Choosing the program location** - Move the ZIP to a dedicated folder where you'd like the program to be. Leave the file explorer open with 
-4. **Unzipping the program** - You can do this by right-clicking the ZIP and then click `Extract all...`.
-5. **Opening the Command Line** - Press the Windows key or click the Windows search bar then type `cmd` and click `Command Prompt`.
-6. **Moving to the program folder** - Within the command prompt type `cd` add a space. Then from the file explorer copy the program location and paste it into the command prompt.
-7. **Installing program libraries** - Type `pip install -r requirements.txt` and press enter to run the command, this may take a minute. (If you get an error try adding
+### 1. **Installing Python**
+Follow the instructions to download [Python 3.11](https://www.python.org/downloads/release/python-3119/). When installing Python be sure to check the box that says "Add Python to PATH" or add Python to environment variable.
+![install-python](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/a7d3957d-6537-42ee-bf5b-125ed9be0ddc)
+
+***
+
+### 2. **Downloading the program**
+Navigate to the [main Github page](https://github.com/Quorum-Code/photo-metadata-extractor-tool), click the green `Code` button, then at the bottom click `Download ZIP`.
+
+***
+
+### 3. **Choosing the program location**
+Move the ZIP to a dedicated folder where you'd like the program to be. 
+
+***
+
+### 4. **Unzipping the program**
+You can do this by right-clicking the ZIP and then click `Extract all...`. Leave the file explorer open, we need to copy the folder location for the next step.
+
+***
+
+### 5. **Opening the Command Line**
+Press the Windows key or click the Windows search bar then type `cmd` and click `Command Prompt`.
+![move-cmd](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/2bc1f819-b787-4d31-b27d-29871ab0290d)
+
+***
+
+### 6. **Moving to the program folder**
+Within the command prompt type `cd` add a space. Then from the file explorer copy the program location and paste it into the command prompt.
+
+*Click at the arrow to select the folder path as text*
+
+![copy-file-path](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/22eeafae-1038-4029-8c42-3d197d4fdc79)
+
+*The text should look similar to the above*
+
+![copy-file-path-result](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/555ee87d-5ba3-4ae6-94ed-d3b63244b72a)
+
+*Command within the command line interface*
+
+![move-cmd](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/7db47ed1-763c-49a1-88fb-b800ebfc39f0)
+
+***
+
+### 7. **Installing program libraries** - Type `pip install -r requirements.txt` and press enter to run the command, this may take a minute. (If you get an error try adding
 `--user` to the end of the command, this installs the libraries to the current user.)
 
 ***
@@ -22,3 +60,4 @@ Follow instructions [here](https://github.com/Quorum-Code/photo-metadata-extract
 
 1. Open the command line interface in the PMET folder, from the file explorer right-click within the window, but not on a file or folder, and select `Open in Terminal`.
 2. Type `python main.py` in the command line and press enter to run the program.
+![run-pmet](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/9d1026f4-6dc6-4f25-a2a5-23033509c469)
