@@ -1,9 +1,6 @@
 # Installing the Machine Learning Models
 
-<a href="https://drive.google.com/drive/folders/1EvH1aL8d_8VqJwwJUmKugNbUAYCtS93L" target="_blank"> Link to MLM Files </a>
-
-[Link to ML models directory](https://drive.google.com/drive/folders/1EvH1aL8d_8VqJwwJUmKugNbUAYCtS93L){:target="_blank"} \
-*Note: the files have been moved and may look different than the image below.*
+[Link to MLM Files](https://drive.google.com/drive/folders/1EvH1aL8d_8VqJwwJUmKugNbUAYCtS93L)
 
 ![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/0b24065f-ed2c-4de6-969d-72c6c500c8c6)
 1. Follow the link above to the stored machine-learning models
