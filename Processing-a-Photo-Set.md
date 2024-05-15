@@ -8,17 +8,23 @@ The following instructions assume you have opened the program, if you have not, 
 ### 2. Verify Valid Photo Set
 Having a well-formed photo set improves the chances of getting useful results from the processing. You can find best practices for taking and managing photos [here]().
 
+### 3. Verify Set OCLC Credentials
+
 ***
 
 ## Processing the Photo Set
 
 ### 1. Move to the Extraction Page
 
+Click on `Extraction` to move to the dedicated page.
+
 ![move-to-extraction-page](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/9130268a-0997-41f7-aa91-2211b19344c4)
 
 ***
 
 ### 2. Select the photo set folder
+
+Click the `Photo Folder` button and select the photo-set folder.
 
 ![open-file-explorer](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/61682a9a-e5a2-4cdd-ad3f-f4ab468ec3b2)
 
@@ -27,6 +33,10 @@ Having a well-formed photo set improves the chances of getting useful results fr
 ***
 
 ### 3. Start Extraction
+
+Click the `Process Photos` button to start the extraction, this can take a significant amount of time depending on the system and the number of photos being processed. 
+
+*Did the program crash?* If so, you may need to install the Machine learning Models, instructions can be found [here]().
 
 ![start-extraction](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/606af348-1b8e-45d9-9aa6-644840c7c598)
 
