@@ -1,7 +1,7 @@
 # Installing PMET on Windows 10
 
 ## Downloading MLM
-1. **Downloading the MLM Folder** - The download may take some time so it can be faster to download the Machine Learning Models in the background while installing PMET.
+1. **Downloading the MLM Folder** - The download may take some time so it can be faster to download the Machine Learning Models in the background while installing PMET. Download the zip file [here](https://drive.google.com/drive/folders/1EvH1aL8d_8VqJwwJUmKugNbUAYCtS93L).
 
 ## Installing PMET
 ### 1. **Installing Python**
