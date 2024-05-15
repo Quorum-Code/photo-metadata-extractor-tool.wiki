@@ -1,8 +1,53 @@
 # Processing a Photo Set
 
-## Note
+## Before Getting Started...
+
+### 1. Verify Program Installed
 The following instructions assume you have opened the program, if you have not, follow the instructions [here]() and return to this page once complete.
+
+### 2. Verify Valid Photo Set
+Having a well-formed photo set improves the chances of getting useful results from the processing. You can find best practices for taking and managing photos [here]().
 
 ***
 
-## 
+## Processing the Photo Set
+
+### 1. Move to the Extraction Page
+
+![move-to-extraction-page](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/9130268a-0997-41f7-aa91-2211b19344c4)
+
+***
+
+### 2. Select the photo set folder
+
+![open-file-explorer](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/61682a9a-e5a2-4cdd-ad3f-f4ab468ec3b2)
+
+![select-photo-set-folder](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/3e58f53a-0a23-4721-b5c8-ffb89b58477a)
+
+***
+
+### 3. Start Extraction
+
+![start-extraction](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/606af348-1b8e-45d9-9aa6-644840c7c598)
+
+***
+
+### 4. Wait for the Extraction to complete
+
+![extraction-in-progress](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/2d789db1-66a0-466b-bf74-929e3cd2582f)
+
+![extraction-complete](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/8b9f054f-2544-492f-b3e3-1ca07ec4a982)
+
+***
+
+### 5. Start Querying
+
+![start-querying](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/bcac8dc8-3650-4f22-a4d3-d0de0a380ec5)
+
+***
+
+### 6. View the results
+
+![querying-finished](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/4a12586d-a028-4308-b280-af2429ce9e10)
+
+![querying-result](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/c62a4ff3-a473-4390-a945-b9833d081e02)
