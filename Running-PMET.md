@@ -13,7 +13,7 @@ Open `File Explorer` and navigate to where you've stored the PMET program. Then 
 
 ### 3. **Move to the program**
 Within the command line interface type `cd`, then a space, and then the file path to where you've stored the program.
-
+![move-cmd](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/9a8b84ef-fdee-48c4-955a-2b466fb1ae54)
 
 ***
 
