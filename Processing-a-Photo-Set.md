@@ -36,7 +36,7 @@ Click the `Photo Folder` button and select the photo-set folder.
 
 Click the `Process Photos` button to start the extraction, this can take a significant amount of time depending on the system and the number of photos being processed. 
 
-*Did the program crash?* If so, you may need to install the Machine learning Models, instructions can be found [here]().
+*Did the program crash?* If so, you may need to install the Machine learning Models, instructions can be found [here](https://github.com/Quorum-Code/photo-metadata-extractor-tool/wiki/Installing-PMET#installing-mlm).
 
 ![start-extraction](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/606af348-1b8e-45d9-9aa6-644840c7c598)
 
@@ -57,6 +57,10 @@ Click the `Process Photos` button to start the extraction, this can take a signi
 ***
 
 ### 6. View the results
+
+Once the process finishes a popup will appear, click `Yes` to open the results in the file explorer. The resulting file will be selected in the file explorer.
+
+The default location of extraction results is in a folder within the program files called `extracted_data`.
 
 ![querying-finished](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/4a12586d-a028-4308-b280-af2429ce9e10)
 
