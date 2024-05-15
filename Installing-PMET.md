@@ -45,7 +45,7 @@ Within the command prompt type `cd` add a space. Then from the file explorer cop
 
 ***
 
-### 7. **Installing program libraries** - Type `pip install -r requirements.txt` and press enter to run the command, this may take a minute. (If you get an error try adding
+### 7. **Installing program libraries** - In the command line type `pip install -e . --user` then press enter to run the command. Then type `pip install -r requirements.txt` and press enter to run the command, this may take a minute. (If you get an error try adding
 `--user` to the end of the command, this installs the libraries to the current user.)
 
 ***
