@@ -1,6 +1,6 @@
 # Installing the Machine Learning Models
 
-<a href="https://drive.google.com/drive/folders/1EvH1aL8d_8VqJwwJUmKugNbUAYCtS93L" target="_blank">Link to MLM Files</a>
+<a href="https://drive.google.com/drive/folders/1EvH1aL8d_8VqJwwJUmKugNbUAYCtS93L" target="_blank"> Link to MLM Files </a>
 
 [Link to ML models directory](https://drive.google.com/drive/folders/1EvH1aL8d_8VqJwwJUmKugNbUAYCtS93L){:target="_blank"} \
 *Note: the files have been moved and may look different than the image below.*
