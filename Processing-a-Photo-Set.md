@@ -44,6 +44,8 @@ Click the `Process Photos` button to start the extraction, this can take a signi
 
 ### 4. Wait for the Extraction to complete
 
+Wait for the `Text Extraction in Progress` to change to `Text Extraction Complete`. Once the extraction is complete the program will automatically select the extracted data to be queried.
+
 ![extraction-in-progress](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/2d789db1-66a0-466b-bf74-929e3cd2582f)
 
 ![extraction-complete](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/8b9f054f-2544-492f-b3e3-1ca07ec4a982)
@@ -51,6 +53,8 @@ Click the `Process Photos` button to start the extraction, this can take a signi
 ***
 
 ### 5. Start Querying
+
+Once the photo extraction has been completed, press the `Process Queries` button to start the queries.
 
 ![start-querying](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/bcac8dc8-3650-4f22-a4d3-d0de0a380ec5)
 
@@ -60,7 +64,7 @@ Click the `Process Photos` button to start the extraction, this can take a signi
 
 Once the process finishes a popup will appear, click `Yes` to open the results in the file explorer. The resulting file will be selected in the file explorer.
 
-The default location of extraction results is in a folder within the program files called `extracted_data`.
+The default location of extraction results is in a folder within the PMET program folder called `extracted_data`.
 
 ![querying-finished](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/4a12586d-a028-4308-b280-af2429ce9e10)
 
