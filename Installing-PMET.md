@@ -51,5 +51,15 @@ In the command line type `pip install -e . --user` then press enter to run the c
 
 ***
 
+### 8. **Verify the Program Runs**
+Within the command line type `python main.py` and press enter. It may take a moment to start up, but should open a window similar to the image below.
+
+*Note: the program can be opened now but the photo extraction process will not work until the machine learning models have been installed.*
+
+![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/2a2ab974-d632-4954-8135-da80069474f2)
+
 ## Installing MLM
+
+
+
 Follow instructions [here](https://github.com/Quorum-Code/photo-metadata-extractor-tool/wiki/Installing-Machine-Learning-Models).
