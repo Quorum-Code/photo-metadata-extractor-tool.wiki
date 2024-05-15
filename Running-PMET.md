@@ -7,12 +7,14 @@ Press the Windows key and search `cmd` and open the `Command Prompt`.
 
 ### 2. **Moving to the program folder**
 Open `File Explorer` and navigate to where you've stored the PMET program. Then select the path as text and copy it by pressing `Ctrl + C`.
+
 ![copy-file-path](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/22eeafae-1038-4029-8c42-3d197d4fdc79)
 
 ***
 
 ### 3. **Move to the program**
 Within the command line interface type `cd`, then a space, and then the file path to where you've stored the program.
+
 ![move-cmd](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/9a8b84ef-fdee-48c4-955a-2b466fb1ae54)
 
 ***
