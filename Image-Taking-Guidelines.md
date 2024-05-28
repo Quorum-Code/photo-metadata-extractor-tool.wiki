@@ -8,13 +8,15 @@
 
 3. Read the image-taking guidelines, taking better photos results in more accurate records being acquired.
 
-* Images should also be taken in the order they should be processed in as they will be ordered by date created.
+* Images should also be taken in the order they should be processed in, as they will be ordered by the date created.
 
 * *Note: There are no restrictions on the size of image files*
 
 ## Image Taking Guidelines
 
-1. Minimize extraneous text, all text in an image will be extracted
+1. Minimize extraneous text, all text in an image will be extracted.
+
+2. Make sure that the final photos are properly oriented. Any photos that are not correctly rotated will be misinterpreted and result in no or bad results.
 
 ## Examples of acceptable image pairs
 
