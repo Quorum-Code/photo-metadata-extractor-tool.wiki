@@ -1,6 +1,20 @@
 # Overall Process Guidelines
 
-![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/1be31257-e80d-4dba-bdbd-a3ee7bdb3ddd)
+1. Review which process-mode you will be using. Pair-Photo processing has some restrictions, such as, photos must be taken in order: SuDoc then title page. Single-Photo processing works regardless of image ordering.
+
+2. Make sure your device takes photos in an acceptable format. (JPEG, PNG, and many common photo formats)
+
+*iPhones may produce '.heic' photos, this format is not machine-processable. A file converter must be used before extraction, you can find one [here](https://cloudconvert.com/heic-to-jpg).*
+
+3. Read the image-taking guidelines, taking better photos results in more accurate records being acquired.
+
+* Images should also be taken in the order they should be processed in as they will be ordered by date created.
+
+* *Note: There are no restrictions on the size of image files*
+
+## Image Taking Guidelines
+
+1. Minimize extraneous text, all text in an image will be extracted
 
 ## Examples of acceptable image pairs
 
