@@ -12,4 +12,4 @@ Valid credentials are needed to be able to query or search with the OCLC API.
 
 5. Enter your client ID and client secret into the page and press save.
 
-6. The file is saved to the current user's home directory within a folder named 'pmet'. Accessible through the explorer with `~/pmet`.
+6. The file is saved to the current user's home directory within a folder named 'pmet'. Accessible through the explorer by navigating to your User directory.
