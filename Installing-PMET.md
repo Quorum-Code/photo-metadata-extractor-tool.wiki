@@ -17,7 +17,7 @@ Navigate to the [main Github page](https://github.com/Quorum-Code/photo-metadata
 ***
 
 ### 3. **Choosing the program location**
-Move the ZIP to a dedicated folder where you'd like the program to be. 
+Move the ZIP to a dedicated folder where you'd like the program to be located. 
 
 ***
 
