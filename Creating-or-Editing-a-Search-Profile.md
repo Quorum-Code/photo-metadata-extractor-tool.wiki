@@ -57,7 +57,7 @@ Paste the text into the file, if it is at the end you may need to remove the tra
 
 ## 5. Edit properties to meet your needs
 
-Skip to [here]() to learn about editing the query profile properties.
+Skip to [here](#profile-properties) to learn about editing the query profile properties.
 
 # Editing a Search Profile
 
