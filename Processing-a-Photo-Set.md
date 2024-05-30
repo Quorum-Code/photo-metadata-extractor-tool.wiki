@@ -51,8 +51,19 @@ Wait for the `Text Extraction in Progress` to change to `Text Extraction Complet
 ![extraction-complete](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/8b9f054f-2544-492f-b3e3-1ca07ec4a982)
 
 ***
+### 5. Edit Extraction
 
-### 5. Start Querying
+Once the photo extraction has been completed, the user may edit the extracted data in the "OCR Extraction Processing" tab. Select the most recently completed extracted file, edit the needed entries and click the save button at the bottom of the page.
+
+![ocr-extract-page](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/4df06fe9-09d2-47a6-a182-ee383bc02b53)
+![ocr_ext_page_ext_sel](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/83f38d5d-91ae-4936-9e52-564f63792088)
+![ocr_ext_save](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/b06b8108-5156-4a8c-846e-5be872667a9b)
+
+Note: In order to load or save an extract the file needs to have been produced or match the columns of a sheet produced by the "Process Mode" setting found in the settings tab. In other words, if you are editing a "Pair-Photo" extract the sheet will only save if the setting is in "Pair-Photo".    
+
+***
+
+### 6. Start Querying
 
 Once the photo extraction has been completed, press the `Process Queries` button to start the queries.
 
@@ -60,7 +71,7 @@ Once the photo extraction has been completed, press the `Process Queries` button
 
 ***
 
-### 6. View the results
+### 7. View the results
 
 Once the process finishes a popup will appear, click `Yes` to open the results in the file explorer. The resulting file will be selected in the file explorer.
 
