@@ -18,6 +18,16 @@
 
 2. Make sure that the final photos are properly oriented. Any photos that are not correctly rotated will be misinterpreted and result in no or bad results.
 
+## Examples for taking good Photos
+
+### Extraneous Text
+
+This is a particularly difficult document to photograph, it has a wide title and has non-SuDoc text below the Sudoc call number.
+
+| Misinterpreted Photo | ![misinterpreted_photo](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/5bd45da4-44fb-4cb7-aaa4-5ec6c9f9b37c) |
+|----------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
+| Best Case Photo      | ![best_case_photo](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/b2a9d31d-b353-4661-9ce8-99529414e365)      |
+
 ## Examples of acceptable image pairs
 
 ![image](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/6c5c7b0e-50e4-43f8-83b5-de16a46d8ec4)
