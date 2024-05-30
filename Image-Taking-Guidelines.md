@@ -24,9 +24,10 @@
 
 This is a particularly difficult document to photograph, it has a wide title and has non-SuDoc text below the Sudoc call number.
 
-| Misinterpreted Photo | ![misinterpreted_photo](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/5bd45da4-44fb-4cb7-aaa4-5ec6c9f9b37c) |
-|----------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-| Best Case Photo      | ![best_case_photo](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/b2a9d31d-b353-4661-9ce8-99529414e365)      |
+| Example Text | Image Example | Extracted Text|
+|-|-|-|
+| Misinterpreted Photo | <img src="https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/5bd45da4-44fb-4cb7-aaa4-5ec6c9f9b37c" width=400 /> | DOCS S 1.71/2 1981 supp. [printed guide] CU |
+| Best Case Photo      | <img src="https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/129233896/b2a9d31d-b353-4661-9ce8-99529414e365" width=400 /> | DOCS S 1.71/2 1981 |
 
 ## Examples of acceptable image pairs
 
