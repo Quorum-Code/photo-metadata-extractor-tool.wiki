@@ -53,7 +53,7 @@ Wait for the `Text Extraction in Progress` to change to `Text Extraction Complet
 ***
 ### 5. Edit Extraction
 
-Once the photo extraction has been completed, the user may edit the extracted data in the "OCR Extraction Processing" tab. Select the most recently completed extracted file, edit the needed entries and click the save button at the bottom of the page.
+Once the photo extraction has been completed, the user may edit the extracted data in the "OCR Extraction Processing" tab. Select the most recently completed extract file, edit the needed entries and click the save button at the bottom of the page.
 
 ![ocr-extract-page](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/4df06fe9-09d2-47a6-a182-ee383bc02b53)
 ![ocr_ext_page_ext_sel](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/83f38d5d-91ae-4936-9e52-564f63792088)
