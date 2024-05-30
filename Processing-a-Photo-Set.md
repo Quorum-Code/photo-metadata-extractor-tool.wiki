@@ -59,7 +59,7 @@ Once the photo extraction has been completed, the user may edit the extracted da
 ![ocr_ext_page_ext_sel](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/83f38d5d-91ae-4936-9e52-564f63792088)
 ![ocr_ext_save](https://github.com/Quorum-Code/photo-metadata-extractor-tool/assets/135068971/b06b8108-5156-4a8c-846e-5be872667a9b)
 
-Note: In order to load or save an extract the file needs to have been produced or match the columns of a sheet produced by the "Process Mode" setting found in the settings tab. In other words, if you are editing a "Pair-Photo" extract the sheet will only save if the setting is in "Pair-Photo".    
+Note: In order to load or save an extract the file needs to have been produced or match the columns of a sheet produced by the "Process Mode" setting found in the "Settings" tab. In other words, if you are editing a "Pair-Photo" extract the sheet will only save if the setting is in "Pair-Photo".    
 
 ***
 
